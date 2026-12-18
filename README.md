@@ -21,12 +21,13 @@ I focus on clean UI architecture, **React profiling & performance optimization**
 
 ---
 
-### What I Build & Engineering Impact
+### What I Bring to Engineering Teams
 
-- **Enterprise Auth & Security:** Enforced least-privilege security across **180+ API routes** using **Keycloak** (SSO & username/password), **MSAL**, and country-scoped **RBAC**.
-- **Real-Time IoT & Analytics:** Built live IoT data streaming and monitoring with **WebSockets** and **MQTT**, and cut API latency using **ClickHouse** materialized views, bloom filter indexes, and caching.
-- **UI Architecture & Design Systems:** Led a 15+ screen **MUI** revamp (i18n, multi-theme) and built reusable **React / TypeScript / D3.js** component libraries documented in **Storybook**.
-- **Quality, Observability & AI Workflows:** Configured **SonarQube**, **Jest & React Testing Library** (80% coverage), **Prometheus / Grafana** monitoring, and built custom **Claude Code** skills & agents for automated audits and i18n enforcement.
+- Building responsive, scalable and maintainable frontend applications.
+- Developing backend services, REST APIs and real-time application features.
+- Improving application performance and overall user experience.
+- Implementing accessibility and internationalization practices.
+- Working with authentication, authorization and cloud-based architectures.
 
 ---
 
@@ -84,21 +85,6 @@ I focus on clean UI architecture, **React profiling & performance optimization**
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
-
-### GitHub Stats
-
-<table>
-  <tr>
-    <td valign="top" width="52%">
-      <img src="https://github-readme-stats.vercel.app/api?username=Akash-Rajmane&show_icons=true&hide_border=true&theme=tokyonight" alt="Akash Rajmane GitHub Stats" width="100%" />
-    </td>
-    <td valign="top" width="48%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akash-Rajmane&hide_border=true&layout=compact&theme=tokyonight" alt="Top Languages" width="100%" />
-    </td>
-  </tr>
-</table>
-
-<br/>
 
 <div align="center">
 
